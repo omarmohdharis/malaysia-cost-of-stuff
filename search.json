@@ -4,14 +4,14 @@
     "href": "index.html",
     "title": "Malaysian Grocery Price Tracker",
     "section": "",
-    "text": "Note\n\n\n\nData covers Apr 2026 – Sep 2026 · Source: PriceCatcher, data.gov.my · Refreshed automatically each month via GitHub Actions."
+    "text": "Note\n\n\n\nData covers May 2026 – Oct 2026 · Source: PriceCatcher, data.gov.my · Refreshed automatically each month via GitHub Actions."
   },
   {
-    "objectID": "index.html#key-metrics-sep-2026",
-    "href": "index.html#key-metrics-sep-2026",
+    "objectID": "index.html#key-metrics-oct-2026",
+    "href": "index.html#key-metrics-oct-2026",
     "title": "Malaysian Grocery Price Tracker",
-    "section": "Key Metrics — Sep 2026",
-    "text": "Key Metrics — Sep 2026\n\n\n\n| Metric | Value |\n|---|---|\n| 🇲🇾 National avg item price | **RM 11.44** (-2.4% vs last month) |\n| 🥇 Cheapest state | **Terengganu** · RM 10.42 |\n| 🔴 Most expensive state | **W.P. Putrajaya** · RM 13.23 |\n| ↔️ Price spread | **RM 2.80** between cheapest and most expensive |"
+    "section": "Key Metrics — Oct 2026",
+    "text": "Key Metrics — Oct 2026\n\n\n\n| Metric | Value |\n|---|---|\n| 🇲🇾 National avg item price | **RM 11.79** (+2.1% vs last month) |\n| 🥇 Cheapest state | **Terengganu** · RM 10.73 |\n| 🔴 Most expensive state | **W.P. Putrajaya** · RM 13.46 |\n| ↔️ Price spread | **RM 2.72** between cheapest and most expensive |"
   },
   {
     "objectID": "index.html#state-price-comparison",
